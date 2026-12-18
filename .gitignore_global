@@ -20,3 +20,7 @@
 .Trashes
 .idea/
 .vscode
+
+.envrc
+
+**/.claude/settings.local.json
